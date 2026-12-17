@@ -1,0 +1,22 @@
+# build products and executables (extensionless files)
+*
+!*.*
+!*/
+!Makefile
+*.o
+.build_flags
+
+# shared via Google Drive (symbolic links in STOLAS/), not under git control
+# (no trailing slash: a symlink is not a directory for git)
+data
+tests
+plot.nb
+
+# simulation output
+*.dat
+*.bin
+
+# misc
+.DS_Store
+.vscode
+*~
